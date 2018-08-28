@@ -9,10 +9,10 @@ Outline the specific design opportunity you have chosen to explore and the ratio
 
 ## Plan of Work
 Identify and describe the work to be done in order to achieve the project aims. This description should break the project into phases and should identify and describe the methods and approaches to be used for each. Draw upon the domain research work to identify suitable methods for further investigations & evaluations. A possible breakdown for phases might be: 
-● Initial Requirements & Design (Week 8) 
-● Prototype & Evaluation (Week 10) 
-● Iteration & Evaluation (Week 11 & 12) 
-● Final Prototype (Week 13) 
+* Initial Requirements & Design (Week 8) 
+* Prototype & Evaluation (Week 10) 
+* Iteration & Evaluation (Week 11 & 12) 
+* Final Prototype (Week 13) 
 
 **To assist you in generating a plan of work:** You will be aiming to produce a proof-of-concept prototype at the end of the semester. A “proof-of-concept” prototype balances function and simulation in such a way as to enable users to fully understand the interactivity, purpose and usage of your solution. When considering your prototype, you should frame it according to what you want to learn about your domain/problem space. At the end of the semester, your prototype should have undergone **at least one** evaluation with the target audience prior to final delivery at the showcase. There are 2 stand-ups included in the assessment of the Design Prototype - these will take place in Week 9 and Week 11 and are intended to gauge the team progress. You consider utilising these as milestone deadlines in your planning.
 
@@ -29,9 +29,9 @@ Ryan:
 
 ## Score Analysis
 The team should provide a SCORE analysis of the project and team. In conducting the analysis, you should be answering the question “What do we need to have this project succeed?” and should consider: 
-● Strengths within the team - in skills, knowledge, experience, access, attitudes, work ethic. This should look beyond the technical and design skills of the team. You are not your ability to code well in a particular language. 
-● Strengths around the project concept - ie. access to resources, user groups. 
-● Challenges within the team - what might prevent the team working together effectively. 
-● Challenges around the project - concept, domain, access etc 
-● Options - what opportunities & risks exist in the project concept, project workload or approach, team dynamics. Every opportunity is a risk, and every risk is an opportunity. 
-● Responses - how others might respond to the project
+* Strengths within the team - in skills, knowledge, experience, access, attitudes, work ethic. This should look beyond the technical and design skills of the team. You are not your ability to code well in a particular language. 
+* Strengths around the project concept - ie. access to resources, user groups. 
+* Challenges within the team - what might prevent the team working together effectively. 
+* Challenges around the project - concept, domain, access etc 
+* Options - what opportunities & risks exist in the project concept, project workload or approach, team dynamics. Every opportunity is a risk, and every risk is an opportunity. 
+* Responses - how others might respond to the project
