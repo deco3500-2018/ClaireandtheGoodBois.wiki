@@ -99,6 +99,7 @@ Some possible emotions that users could experience that we hope to avoid include
 * **Bored** - The participant has no strong feelings about the system due to a lack of interest
 
 **Effectiveness**
+
 In order for our system to be effective we will need to ensure that our system is engaging enough that our target audience will be intrigued in the system. We also will need to ensure that the system effectively conveys our intended message. Ensuring that the system conveys the message will need to be given priority over the system being enjoyable as its our primary goal to raise awareness. For our testing opportunity in a classroom setting, we will need to ensure that the data provided is unbiased and genuine. This should apply to any other testing we plan to do in the future. 
 
 With regards to our team, it should be a priority to maintain communication and organisation amongst the respective team members. Communicating the plans and ideas which members have to the team will be an effective way of keeping everyone up to date. Following our structured plan should help maintain organisation. 
