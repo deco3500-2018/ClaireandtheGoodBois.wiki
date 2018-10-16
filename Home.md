@@ -13,8 +13,8 @@
 * [Sample phrases](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Dyslexia-sample-phases-and-user-testing)
 
 ## Development
-* [Firebase] (https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Firebase-database)
-* [Connecting to UQ Zones] (https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Connecting-to-UQ-Zones)
+* [Firebase](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Firebase-database)
+* [Connecting to UQ Zones](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Connecting-to-UQ-Zones)
 
 ## Reports:
 * [Proposal](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Proposal)
