@@ -18,3 +18,4 @@
 
 ## Reports:
 * [Proposal](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Proposal)
+* [Design Process](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Design-Process)
