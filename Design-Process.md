@@ -23,7 +23,9 @@ Through out the semester interviews were conducted with three high school teache
 
 ## Group Members contribution:
 ### Andy
-* 
+* Designing the Paper Prototype
+* Designing the Low-Fidelity Prototype
+* Designing the Medium-Fidelity Prototype
 
 ### Claire
 * Interviews with teachers
