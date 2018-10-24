@@ -1,7 +1,17 @@
 # Conference poster
 ![conference poster](https://i.imgur.com/b5nmVOx.png)
 
-## Prototype:
+## Low Fidelity Prototype:
+https://www.figma.com/file/Ur2JVNfTiqbtvJs68ZdGVWQj/Low-Fidelity-Prototype?node-id=0%3A1
+
+This prototype was originally a paper prototype that has been converted into a Figma prototype for ease of use. Press the play button in the top right corner of the screen to commence the prototype.
+
+## Medium Fidelity Prototype:
+https://www.figma.com/file/e5oaDhT7oJ0rBMCcRXOQTgOQ/Medium-Fidelity-Prototype?node-id=0%3A1
+
+Press the play button in the top right corner of the screen to commence the prototype. 
+
+## Final Prototype:
 https://deco3500-2018.github.io/ClaireandtheGoodBois/
 
 Simply enter any username you would like on the first page and press enter, then continue through the prototype until the end and press continue to see another phrase.
