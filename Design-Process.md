@@ -24,8 +24,10 @@ Through out the semester interviews were conducted with three high school teache
 ## Group Members contribution:
 ### Andy
 * Designing the Paper Prototype
-* Designing the Low-Fidelity Prototype
-* Designing the Medium-Fidelity Prototype
+* Designing the Low-Fidelity, Paper Prototype
+* Designing the Medium-Fidelity, Figma Prototype
+* Conducting User Testing of the Low Fidelity Prototype With University Students
+* Conducting User Testing of the Medium Fidelity Prototype With University Students and High School Students
 
 ### Claire
 * Interviews with teachers
