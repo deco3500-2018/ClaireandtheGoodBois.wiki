@@ -28,6 +28,7 @@ Through out the semester interviews were conducted with three high school teache
 * Designing the Medium-Fidelity, Figma Prototype
 * Conducting User Testing of the Low Fidelity Prototype With University Students
 * Conducting User Testing of the Medium Fidelity Prototype With University Students and High School Students
+* Designing Layout for Brochures
 
 ### Claire
 * Interviews with teachers
