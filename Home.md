@@ -5,6 +5,7 @@
 ## Major Changes to Project:
 * [Change in Technology](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Change-in-Technology-from-AR-to-Web-app)
 * [Change in Aesthetic Design](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Change-in-Aesthetic-Design-from-Paper-Prototype-to-Final-Prototype) 
+*[Change in Functionality](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Change-in-Functionality-from-Low-to-Medium-Fidelity-Prototype)
 
 ## User Research:
 * [Understanding Dyslexia](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Understanding-dyslexia-(Sufferer-POV))
