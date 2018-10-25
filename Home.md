@@ -13,7 +13,7 @@
 
 ## User Testing:
 * [Sample phrases](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Dyslexia-sample-phases-and-user-testing)
-* [High School Testing] (https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/High-School-Student-User-Testing)
+* [High School Testing](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/High-School-Student-User-Testing)
 
 ## Development
 * [Firebase](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Firebase-database)
