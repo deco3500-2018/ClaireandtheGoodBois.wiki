@@ -10,21 +10,21 @@ Each user was sat down and asked to provide their grade level and high school. T
 
 # Results
 ## Participant 1
-Grade: 11, School: St Aidan's Anglican Girls School
+**Grade: 11**, **School: St Aidan's Anglican Girls School**
 * What did you learn with this experience?
 * Does this system succeed at raising awareness to the burdens of living with dyslexia?
 * How do you feel like your classmates would respond to a system like this?
 * How would you improve this system?
 
 ## Participant 2
-Grade: 11, School: Ipswich Grammar School
+**Grade: 11**, **School: Ipswich Grammar School**
 * What did you learn with this experience?
 * Does this system succeed at raising awareness to the burdens of living with dyslexia?
 * How do you feel like your classmates would respond to a system like this?
 * How would you improve this system?
 
 ## Participant 3
-Grade: 12, School: Centenary State High school
+**Grade: 12**, **School: Centenary State High school**
 * What did you learn with this experience?
 * Does this system succeed at raising awareness to the burdens of living with dyslexia?
 * How do you feel like your classmates would respond to a system like this?
