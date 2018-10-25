@@ -9,7 +9,7 @@
 
 ## User Research:
 * [Understanding Dyslexia](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Understanding-dyslexia-(Sufferer-POV))
-* [interviews with high school teachers](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Interview-with-teachers)
+* [Interviews with High School Teachers](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Interview-with-teachers)
 
 ## User Testing:
 * [Sample phrases](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Dyslexia-sample-phases-and-user-testing)
