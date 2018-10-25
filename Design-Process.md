@@ -6,9 +6,18 @@ https://deco3500-2018.github.io/ClaireandtheGoodBois/
 
 Simply enter any username you would like on the first page and press enter, then continue through the prototype until the end and press continue to see another phrase.
 
-## Problem Space:
-what is the problem space and how did you address it?
+## Summary:
+### Problem Space:
+For this project, the main domain considered is ‘learning disabilities’. Specifically, we are concerned with raising awareness of learning disabilities through empathy, specifically Dyslexia. Dyslexia is a fairly common disorder with an estimated 5 - 10% of the global population having the disorder (Dyslexiahelp, 2004).
 
+As students with learning disabilities often perform worse than their non-learning disabled peers, the disadvantaged students might experience the feelings of isolation and lack of worth that are common in underachieving students (Wolfe, Fantuzzo & Wolfe, 1986). Additionally, due to their invisible and sometimes difficult to define nature, some students may be misdiagnosed or go undiagnosed completely, further exacerbating existing issues (Kelman & Lester, 1997).
+
+In a 2014 paper by Coulton et al., concepts of empathy in the design of interactive system are explored. While they identify different kinds of empathy with varying levels of ‘depth’ (cognitive, affective, and compassionate), they also state that there exists great difficulty in facilitating experiences that deliver different kinds of empathy. A key insight into designing for empathy is that “leveraging a pre-existing shared interest between the users provides basis from which empathy may be developed” (Coulton et al., 2014). They apply this in a provided example in which they designed a digital candle for a church community that allowed infrequent visitors to have a constant presence and maintain a continued connection.
+
+By raising awareness of the unique problems and circumstances that learning disabled people face, the average person might display more empathy and understanding, leading to better social dynamics and academic performance for all involved. 
+
+### How it was addressed:
+Leo is a web application that targets teenagers and teaches them awareness and empathy towards children who have learning disabilities, primarily dyslexia. The user must attempt to decipher a phrase that has been distorted in order to simulate how a child with dyslexia may perceives words. This is done in an attempt to elicit empathy from users towards those with dyslexia.
 
 ## Process
 ### Research:
@@ -23,11 +32,10 @@ Through out the semester interviews were conducted with three high school teache
 
 ## Group Members contribution:
 ### Andy
-* Designing the Paper Prototype
-* Designing the Low-Fidelity, Paper Prototype
-* Designing the Medium-Fidelity, Figma Prototype
-* Conducting User Testing of the Low Fidelity Prototype With University Students
-* Conducting User Testing of the Medium Fidelity Prototype With University Students and High School Students
+* Designing the Low-Fidelity
+* Designing the Figma Prototype
+* Conducting User Testing of the Low-Fidelity Prototype With University Students
+* Conducting User Testing of the Figma Prototype With High School Students
 * Designing Layout for Brochures
 
 ### Claire
