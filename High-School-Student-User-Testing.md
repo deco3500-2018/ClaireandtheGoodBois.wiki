@@ -11,34 +11,34 @@ Each user was sat down and asked to provide their grade level and high school. T
 # Results
 ## Participant 1
 **Grade: 11**, **School: St Aidan's Anglican Girls School**
-* What did you learn with this experience?
+* **What did you learn with this experience?**
 I didn't realise how difficult it was for people living with dyslexia, I always assumed that they struggled but this system helps me visualise how they struggle.
-* Does this system succeed at raising awareness to the burdens of living with dyslexia?
+* **Does this system succeed at raising awareness to the burdens of living with dyslexia?**
 I feel like it could, I would be interested in seeing a dyslexic person use this to see how accurate it is.
-* How do you feel like your classmates would respond to a system like this?
+* **How do you feel like your classmates would respond to a system like this?**
 It's possible that they could learn something from using this, though its more likely that they would not take it seriously. 
-* How would you improve this system?
+* **How would you improve this system?**
 I feel like the system needs some way of rewarding the user for going through it, otherwise they might not feel interested. 
 
 ## Participant 2
 **Grade: 11**, **School: Ipswich Grammar School**
-* What did you learn with this experience?
+* **What did you learn with this experience?**
 I already know people who have dyslexia so I kind of already understood that they have problems with reading. I suppose this system was interesting in trying to represent that. 
-* Does this system succeed at raising awareness to the burdens of living with dyslexia?
+* **Does this system succeed at raising awareness to the burdens of living with dyslexia?**
 I feel like it kind of did, I reckon you would need to make it feel more like real-life if its going to make people feel connected. 
-* How do you feel like your classmates would respond to a system like this?
+* **How do you feel like your classmates would respond to a system like this?**
 I doubt that my classmates would be very interested in something like this, its the sort of thing that our teacher would make us do and we wouldn't take very seriously.
-* How would you improve this system?
+* **How would you improve this system?**
 I can't really think of anything big, maybe some method of making high school students more engaged?
 
 
 ## Participant 3
 **Grade: 12**, **School: Centenary State High school**
-* What did you learn with this experience?
+* **What did you learn with this experience?**
 I already knew kind of how dyslexia worked, but it was informative seeing it being visually simulated
-* Does this system succeed at raising awareness to the burdens of living with dyslexia?
+* **Does this system succeed at raising awareness to the burdens of living with dyslexia?**
 I think definitely, it does a really good job of getting the message across.  
-* How do you feel like your classmates would respond to a system like this?
+* **How do you feel like your classmates would respond to a system like this?**
 I think it depends largely on the classmates, some of my class would respond well to it while others would take very little interest.
-* How would you improve this system?
+* **How would you improve this system?**
 Maybe make the text easier to read? The White on blue kind of makes something that's already challenging, more challenging. I'd suggest making it black on white.
