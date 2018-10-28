@@ -41,4 +41,4 @@ I think definitely, it does a really good job of getting the message across.
 * **How do you feel like your classmates would respond to a system like this?**
 I think it depends largely on the classmates, some of my class would respond well to it while others would take very little interest.
 * **How would you improve this system?**
-Maybe make the text easier to read? The White on blue kind of makes something that's already challenging, more challenging. I'd suggest making it black on white.
+Maybe make the text easier to read? The White on blue kind of makes something that's already challenging, more challenging. This is annoying because the reading the text is already a challenge. I'd suggest making it black on white.
