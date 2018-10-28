@@ -54,6 +54,7 @@ Through out the semester interviews were conducted with three high school teache
 ### Jacob
 * Research into Dysgraphia
 * [Figma Prototype](https://www.figma.com/file/JHvpCNbg5FuO8UToW0pvxTX7/Landing-Page?node-id=0%3A1)
+* User testing with Figma prototype
 * Dyslexic User interview
 * Poster
 
