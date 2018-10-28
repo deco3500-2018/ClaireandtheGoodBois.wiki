@@ -15,3 +15,6 @@ The game displays distorted text in the centre of the screen with the user which
 
 ## Answer Screen
 The text at the top of the screen displays the original text with the original user credited below. At the bottom of the screen is a timeline of all the previous answers mapping how the text has changed over each iteration. In the final prototype, users would be able to proceed to a follow up question by pressing the "Next Question" button but for this prototype, this is where the demonstration ends.
+
+#Significant changes between Low and Medium Fidelity Prototypes
+The medium fidelity prototype made the features of the system much more streamline, doing away with a lot of the various branches that the user could take in the system. The results page and the result timeline page were both compressed into the same page and the user feedback page was removed from the system entirely. The medium fidelity prototype also had a much more simplistic colour pallet. The majority of the system implemented a dark navy background and white font. This pallet was kept consistent over the system to avoid being disorienting. 
