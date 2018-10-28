@@ -42,3 +42,6 @@ I think definitely, it does a really good job of getting the message across.
 I think it depends largely on the classmates, some of my class would respond well to it while others would take very little interest.
 * **How would you improve this system?**
 Maybe make the text easier to read? The White on blue kind of makes something that's already challenging, more challenging. This is annoying because the reading the text is already a challenge. I'd suggest making it black on white.
+
+# Evaluation
+The majority of participants were concerned about the level of engagement which high school participants would gain with the system. This is a notable issue though addressing it would require a large amount of time and brainstorming to find a solution. As a result, addressing it in the final prototype is unlikely. The issue of the systems colour scheme on the other hand is an issue that can be easily addressed in the system. 
