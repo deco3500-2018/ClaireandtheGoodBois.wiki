@@ -1,5 +1,6 @@
 # How to Run the Prototype
 https://www.figma.com/file/e5oaDhT7oJ0rBMCcRXOQTgOQ/Medium-Fidelity-Prototype?node-id=0%3A1
+
 The medium fidelity prototype can be opened by clicking on the link. Once on the figma website you can run the medium fidelity prototype by pressing the play button in the top right corner of the screen. 
 
 # Functionality
