@@ -13,10 +13,12 @@
 ## User Testing:
 * [Sample phrases](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Dyslexia-sample-phases-and-user-testing)
 * [Testing with High School Students](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/High-School-Student-User-Testing)
+* [Testing of Figma prototype](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/User-testing-with-game-oriented-Figma-Prototype)
 
 ## Development
 * [Firebase](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Firebase-database)
 * [Connecting to UQ Zones](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Connecting-to-UQ-Zones)
+* [Game figma prototype](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Figma-Prototype)
 
 ## Reports:
 * [Proposal](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Proposal)
