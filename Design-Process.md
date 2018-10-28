@@ -52,7 +52,10 @@ Through out the semester interviews were conducted with three high school teache
 * User testing of the final proof-of-concept prototype
 
 ### Jacob
-* 
+* Research into Dysgraphia
+* [Figma Prototype](https://www.figma.com/file/JHvpCNbg5FuO8UToW0pvxTX7/Landing-Page?node-id=0%3A1)
+* Dyslexic User interview
+* Poster
 
 ### Ryan
 * 
