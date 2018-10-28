@@ -14,8 +14,9 @@ The user can insert a username and password into the respective text boxes, and 
 The game displays distorted text in the centre of the screen with the user which input the original text above. Below is text which reads "Write what you can see in the box below." In the final prototype, the user will be able to insert their guess in the text box below but for this prototype, the user can proceed by simply pressing the submit button. 
 
 ## Answer Screen
-The text at the top of the screen displays the original text with the original user credited below. At the bottom of the screen is a timeline of all the previous answers mapping how the text has changed over each iteration. In the final prototype, users would be able to proceed to a follow up question by pressing the "Next Question" button but for this prototype, this is where the demonstration ends.
+The text at the top of the screen displays the original text with the original user credited below. In the final prototype, users would be able to proceed to a follow up question by pressing the purple, "Next Question" button but for this prototype, the player can only view this question. Alternatively the user can enter the timeline screen by pressing the orange, "Observe Timeline" button or enter the feedback screen by pressing the green, "Provide Feedback" Button. The "Provide Feedback" button can be also found at the bottom of the Timeline Screen Next Button can be found on both the Timeline and Feedback screens. 
 
 ## Timeline Screen
-
+In the centre of the screen is a timeline of all the previous answers mapping how the text has changed over each iteration. 
 ## Feedback
+The feedback screen allows the user to provide constructive feedback about the system and how it made them feel. Users can submit their feedback by pressing the "Submit" button in the bottom left corner or return to the answer screen by pressing the "Back" button
