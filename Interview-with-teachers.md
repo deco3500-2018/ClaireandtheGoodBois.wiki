@@ -1,3 +1,7 @@
+# Summary
+Interviews were conducted with three different high school teachers from different schools in order to gage whether and where the product could be incorporated into a classroom or school setting. This also gave a better insight as to whether they thought students would engage with a product like this to help target the product in a more effective manner. 
+
+# Responses
 ## What age group do you teach/ grade?
 1. senior grades 10-12
 2. junior 7-10
@@ -18,7 +22,7 @@
 2. Not really mainly covered in assembly 
 3. no not a particular ethics lesson but it gets brought up in school assemblies 
 
-## - Comparing the way schools curriculum caters to teaching ethics to the opinions you have. Do you believe there is much difference? How do they differ?
+## Comparing the way schools curriculum caters to teaching ethics to the opinions you have. Do you believe there is much difference? How do they differ?
 1. No difference schools often have air on the cautious side when it comes to these sort of things as not to offend students/ parents
 2. Nah opinion is the same as the school
 3. From what is said in assemblies my opinion doesn’t really differ but it is not like there is much depth into what is discussed 
