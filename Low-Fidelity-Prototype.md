@@ -20,3 +20,14 @@ The text at the top of the screen displays the original text with the original u
 In the centre of the screen is a timeline of all the previous answers mapping how the text has changed over each iteration. 
 ## Feedback
 The feedback screen allows the user to provide constructive feedback about the system and how it made them feel. Users can submit their feedback by pressing the "Submit" button in the bottom left corner or return to the answer screen by pressing the "Back" button
+
+# Feed back from Tutor
+The name Dyslexia Sim …I strongly believe that you should rethink the name and move away from placing the name of the disability in the name. You are also targeting other learning disabilities, so it is incorrect in saying Dyslexia.  It’s “Sign In” without the dash.
+
+Also, just a heads up there are a heap of UI Templates for web sign in - just a heaps up for next time to save yourself a bit of time. Since the Sign In is not the key part of the experience
+
+3rd Screen - I don’t understand what I am suppose to be doing here. This is meant to be a prototype where you test on users? You should have real examples here
+
+More info please. Also “What can you read?” - try “Write what you can see in the box below”
+
+How did this experience make you feel? Is a very open ended question. Especially when you are dealing with high school students. I can already see the answers being “I dunno” “Good” “*Insert emoji here*”
