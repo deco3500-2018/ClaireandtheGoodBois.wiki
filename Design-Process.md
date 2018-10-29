@@ -28,6 +28,7 @@ From this original concept more research was done into the accessibility AR syst
 Through out the semester interviews were conducted with three high school teachers, and one dyslexia sufferer to gain a better understanding of not only dyslexia on a everyday basis but also how the system could be incorporated into a class room. More information as to the results of interviews with teachers can be found [here](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Interview-with-teachers), and the interview with the dyslexia sufferer [here](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Understanding-dyslexia-(Sufferer-POV)).
 
 ### Design:
+A low fidelity prototype was designed in order to obtain some early stage feedback on our systems design. The prototype was made using the Figma program. The system did away with the original idea of utilising AR technology as the research stage found that AR technology was not suitable for raising awareness on a large scale due to its rarity. User testing was performed using the low fidelity prototype with a variety of University Students. Feedback was also gained from tutors and fellow team members. Evaluating the participant feedback determined that participants found the prototypes colour scheme childish and disorienting and its functionality to be needlessly complicated. (More info on user testing can be found here.)
 
 ## Group Members contribution:
 ### Andy
