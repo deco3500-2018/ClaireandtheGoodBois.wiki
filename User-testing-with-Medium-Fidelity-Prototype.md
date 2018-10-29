@@ -1,4 +1,4 @@
-# User testing on [Figma Prototype](https://www.figma.com/file/JHvpCNbg5FuO8UToW0pvxTX7/Landing-Page?node-id=0%3A1)
+# User testing on Medium-Fidelity Prototype
 User is given the problem space and concept.
 Users will be asked questions regarding the Figma prototype.
 
