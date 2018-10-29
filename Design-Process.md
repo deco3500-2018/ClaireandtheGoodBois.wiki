@@ -45,6 +45,8 @@ The [medium fidelity prototype](https://github.com/deco3500-2018/ClaireandtheGoo
 
 The final prototype was created in html, css, and JavaScript utilising a [firebase](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Firebase-database) database to distort the phrases. The design of the prototype was changed considerably between the medium fidelity prototype and the final proof-of-concept prototype. This involved lightening the colour scheme, and adding more information about dyslexia so that users have more context before they begin the simulation. When user testing was conducted on this prototype the responses received were positive with all tested stating that they were more empathetic to those with dyslexia. 
 
+![final prototype design](https://i.imgur.com/sKlvWCo.png)
+
 There were a couple of limitation to the prototype, a major one being that disabilities or disorders are never going to possible to simulate accurately as everyone has a different experience. Thus the product that was created was the most accurate to the information that was gathered on the disorder. Another major limitation was gaining access to the target audience with very few high school students were tested, and these testing sessions tended to have limited surface level questions so the full depth of the product was never tested. There possibly wasn’t enough testing conducted each prototype as on average on three people were tested which isn’t enough to get an accurate representation of the population.
 
 ## Group Members contribution:
