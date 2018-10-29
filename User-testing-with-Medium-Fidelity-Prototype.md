@@ -1,4 +1,4 @@
-#Testing with High school students
+# Testing with High school students
 ## Context
 User Testing was conducted on 3 high school students from various grade levels and schools. User Testing was conducted with the intent of gaining insights only achievable from performing users tests with the intended target demographic. Each high school student provided their grade level and the school they attended but their names were not obtained in order to maintain privacy. 
 
