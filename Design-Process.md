@@ -29,7 +29,6 @@ Through out the semester interviews were conducted with three high school teache
 
 ### Design:
 
-
 ## Group Members contribution:
 ### Andy
 * Designing the Low-Fidelity
