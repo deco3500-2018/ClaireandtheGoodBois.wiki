@@ -1,4 +1,3 @@
-# User testing on Medium-Fidelity Prototype
 User is given the problem space and concept.
 Users will be asked questions regarding the Figma prototype.
 
