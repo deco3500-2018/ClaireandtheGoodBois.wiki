@@ -13,7 +13,6 @@
 ## User Testing:
 * [Sample phrases](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Dyslexia-sample-phases-and-user-testing)
 * [Testing of Low Fidelity prototype](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/User-testing-with-Low-Fidelity-Prototype)
-* [Testing with High School Students](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/High-School-Student-User-Testing)
 * [Testing of Medium Fidelity prototype](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/User-testing-with-Medium-Fidelity-Prototype)
 
 ## Development
