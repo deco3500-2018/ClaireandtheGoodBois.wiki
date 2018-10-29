@@ -2,7 +2,7 @@
 ![conference poster](https://i.imgur.com/b5nmVOx.png) 
 
 ##Promotional Material
-###Brochure
+### Brochure
 ![Brochure](https://imgur.com/a/UdiSn1j)
 
 ## Final Prototype:
