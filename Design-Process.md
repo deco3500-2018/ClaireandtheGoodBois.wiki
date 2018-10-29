@@ -32,8 +32,6 @@ A low fidelity prototype was designed in order to obtain some early stage feedba
 
 A medium fidelity prototype was designed in response to the feedback from the previous prototype. This prototype was designed to gain further insight into the systems issues leading up to the final prototype. Testing was conducted on the medium fidelity prototype using both University Students (see here) and High School students as participants for feedback. The feedback from these tests were utilised to develop the final prototype. 
 
-### Prototype:
-
 ## Group Members contribution:
 ### Andy
 * Designing the Low-Fidelity
