@@ -1,3 +1,6 @@
+## Summary
+This was valuable information for the development of the product as it helps determine what aspect of dyslexia should be simulated to not only accurately represent it but also not just minor struggle with the disorder. This helped to determine that reading would be the best aspect to simulate as this is the aspect that affects the sufferer the most. This also seems to be the most common aspect people with dyslexia struggle with the most.
+
 ## Questions:
 1. What aspect is the hardest about dyslexia?
     - Reading - understanding what the sentence actually means, have to re-read sentences multiple times in order to determine the meaning
