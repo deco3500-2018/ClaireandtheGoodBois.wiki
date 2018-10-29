@@ -4,8 +4,6 @@ The use of AR in the original proposed concept mainly focused on turning text se
 ## Change to Web app
 Since the major goal of the project is to raise awareness of disability in the classroom, having the concept accessible to larger number of people is key to raising awareness. Thus this is one of the reason the technology has been changed as AR limits the number of people that would be able to engage with the concept. Where as nearly every high school student will have a smart phone or computer meaning they would be able to engage with a web app (Harris, 2015). Another reason for the change is that in the concepts original form it wasn’t actually utilising the immersive aspects of AR such as being able to interact with AR objects (Billinghurst and Duenser, 2012). Therefore there wasn’t much benefit of including AR in the concept as that element wasn’t adding much to the concept. 
 
-## New concept
-
 ## References
 Billinghurst, M., and A. Duenser. “Augmented Reality in the Classroom.” Computer 45, no. 7 (July 2012): 56–63. https://doi.org/10.1109/MC.2012.111.
 
