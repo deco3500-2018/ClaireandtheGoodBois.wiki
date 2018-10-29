@@ -1,5 +1,5 @@
 # Summary
-Interviews were conducted with three different high school teachers from different schools in order to gage whether and where the product could be incorporated into a classroom or school setting. This also gave a better insight as to whether they thought students would engage with a product like this to help target the product in a more effective manner. 
+Interviews were conducted with three different high school teachers from different schools in order to gage whether and where the product could be incorporated into a classroom or school setting. This also gave a better insight as to whether they thought students would engage with a product like this to help target the product in a more effective manner. These interviews gave much more insight into how to target the product as well as how it could be included within a classroom. From the response it was determined that the product should be target at the younger years on high school as well as making it useable in an assembly setting.
 
 # Responses
 ## What age group do you teach/ grade?
@@ -31,3 +31,8 @@ Interviews were conducted with three different high school teachers from differe
 1. This possibly come through more in the books we study and the subsequent analysis 
 2. Respect towards others especially if someone isn’t as good in a sport in PE
 3. I mainly focus treating others the way you want to be treated and respecting other opinions
+
+## Do you think students would engage with the product?
+1. Yes, but it really going to depend on the student and there are certainly some that wont engage at all
+2. Yeah, girls will more than boys
+3. Yes, but you are probably better targeting the younger years of high school as they are less likely talk back and be disruptive to this sort of exercise
