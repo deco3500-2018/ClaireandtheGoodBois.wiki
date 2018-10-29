@@ -1,7 +1,7 @@
 # Conference poster
 ![conference poster](https://i.imgur.com/b5nmVOx.png) 
 
-##Promotional Material
+## Promotional Material
 ### Brochure
 ![Brochure](https://imgur.com/4XrK3lO)
 
