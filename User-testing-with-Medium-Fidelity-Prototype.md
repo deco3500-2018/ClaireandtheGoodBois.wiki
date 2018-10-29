@@ -48,7 +48,7 @@ Maybe make the text easier to read? The White on blue kind of makes something th
 The majority of participants were concerned about the level of engagement which high school participants would gain with the system. This is a notable issue though addressing it would require a large amount of time and brainstorming to find a solution. As a result, addressing it in the final prototype is unlikely. The issue of the systems colour scheme on the other hand is an issue that can be easily addressed in the system. 
 
 # General Testing
-Jacobs also ran a series of tests on Users inside and outside of the high school demographic.
+A series of tests were also ran on Users inside and outside of the high school demographic.
 As before, Users were given the problem space and concept. Users were asked questions regarding the Figma prototype.
 
 ## UQ Student, 21
