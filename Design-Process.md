@@ -33,10 +33,11 @@ Through out the semester interviews were conducted with three high school teache
 ## Group Members contribution:
 ### Andy
 * Designing the Low-Fidelity
-* Designing the Figma Prototype
+* Designing the Medium-Fidelity Prototype
 * Conducting User Testing of the Low-Fidelity Prototype With University Students
-* Conducting User Testing of the Figma Prototype With High School Students
+* Conducting User Testing of the Medium-Fidelity Prototype With High School Students
 * Designing Layout for Brochures
+* Editing Brochure Content
 
 ### Claire
 * Interviews with teachers
@@ -53,8 +54,8 @@ Through out the semester interviews were conducted with three high school teache
 
 ### Jacob
 * Research into Dysgraphia
-* [Figma Prototype](https://www.figma.com/file/JHvpCNbg5FuO8UToW0pvxTX7/Landing-Page?node-id=0%3A1)
-* User testing with Figma prototype
+* Contributing to Designing Medium-Fidelity Prototype
+* User testing with Medium-Fidelity prototype with various students
 * Dyslexic User interview
 * Poster
 
