@@ -36,5 +36,3 @@ I feel like it helped me understand how it feels to be dyslexic
 I feel like it depends on the user, I learned something from this but a High school student might not care.
 * **How would you improve this system?**
 I would implement a different colour scheme. The bright colours look childish, more appropriate for primary schoolers and the different colours don't really contribute much to the system
-
-# Evaluation
