@@ -3,7 +3,8 @@
 
 ## Promotional Material
 ### Brochure
-![Brochure](https://i.imgur.com/4XrK3lO.png)
+![Brochure1](https://i.imgur.com/80XjN8y.png)
+![Brochure2](https://i.imgur.com/TwgtTYE.png)
 
 ## Final Prototype:
 https://deco3500-2018.github.io/ClaireandtheGoodBois/
