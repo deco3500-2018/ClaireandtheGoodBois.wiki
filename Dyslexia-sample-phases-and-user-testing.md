@@ -1,4 +1,11 @@
-# Phrases
+# Context
+User testing was conducted on phrases that were created to simulate dyslexia, in order to see if phrases were challenging enough for people to feel empathetic to those with dyslexia. The phases were created with the help of a dyslexic person as a way of making sure they were accurate to at least there experience with dyslexia. The information gathered on these phrases would determine whether they would be included in the product.
+
+# Set up
+Before each testing session began the product was explained to the participants so that they had some context before giving their responses. Each participant was given one of the phrases one at a time and then asked to write down what they believed the phrase they were given said. After they had written their guesses to what the phases were they were then asked a couple of questions as to gage how successful each phrase was as well as how effective they were at there intended purpose.
+
+# Results
+## Phrases
 1. The role of music within flim is very impotant. The introduction of sonud to the “slinet” cinema perhaps in the early 1902s. 
 2. ThIs Is fli's snuug fase.
 3. Ha sew e big brown baer.
@@ -169,3 +176,6 @@
 6. Yeah some were quite challenging shows how difficult it can be
 7. Not entirely since there are so many features of dyslexia that aren't even addressed
 8. Yep really cool idea to show the challenge in reading that people with dyslexia face
+
+# Evaluation
+From the results that were gathered it can be determined that some phrases were far more successful at conveying the message then others. This mainly due to some being a lot easier to interpret than others thus not conveying dyslexia as effectively, but overall the majority of the phrases were effective as the participants seemed to indicate it was effective. 
