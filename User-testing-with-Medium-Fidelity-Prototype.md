@@ -9,7 +9,7 @@ Instead of randomly generated passages, both players input a passage which gets 
 ### Any features you would like to add?
 A single player game mode where people can just play by themselves.
 ### How is the aesthetic of the prototype?
-I think a bubbly/soft design might look more pleasing. It looks too serious at the moment. I like light blue and orange.
+I think a bubbly/soft design might look more pleasing. It looks too serious at the moment. I would prefer a light blue and orange colour scheme personally.
 
 ## Distance Education, 15
 ### Would you invite your friends to challenge them?
