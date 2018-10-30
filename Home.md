@@ -21,6 +21,7 @@
 * [Medium Fidelity Prototype](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Medium-Fidelity-Prototype)
 * [Firebase](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Firebase-database)
 * [Connecting to UQ Zones](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Connecting-to-UQ-Zones)
+* [Final alterations to prototype](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Final-alterations-to-prototype)
 
 ## Reports:
 * [Proposal](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Proposal)
