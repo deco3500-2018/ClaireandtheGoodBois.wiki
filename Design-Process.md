@@ -79,4 +79,9 @@ There were a couple of limitation to the prototype, a major one being that disab
 * Poster
 
 ### Ryan
-* 
+* Research into Dyslexia
+* Exploration of tech-stack options
+* Design of more technical prototypes
+* Back-end coding of prototype
+* Database design and deployment
+* Updating prototype in response to feedback
