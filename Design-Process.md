@@ -43,7 +43,7 @@ The [medium fidelity prototype](https://github.com/deco3500-2018/ClaireandtheGoo
 
 ![design of medium fidelity prototype](https://i.imgur.com/Zk6IhqV.png)
 
-The final prototype was created in html, css, and JavaScript utilising a [firebase](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Firebase-database) database to distort the phrases. The design of the prototype was changed considerably between the medium fidelity prototype and the final proof-of-concept prototype. This involved lightening the colour scheme, and adding more information about dyslexia so that users have more context before they begin the simulation. When [user testing](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/User-testing-of-proof-of-concept-prototype) was conducted on this prototype the responses received were positive with all tested stating that they were more empathetic to those with dyslexia. 
+The [final prototype](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Proof-of-concept-prototype) was created in html, css, and JavaScript utilising a [firebase](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/Firebase-database) database to distort the phrases. The design of the prototype was changed considerably between the medium fidelity prototype and the final proof-of-concept prototype. This involved lightening the colour scheme, and adding more information about dyslexia so that users have more context before they begin the simulation. When [user testing](https://github.com/deco3500-2018/ClaireandtheGoodBois/wiki/User-testing-of-proof-of-concept-prototype) was conducted on this prototype the responses received were positive with all tested stating that they were more empathetic to those with dyslexia. 
 
 ![final prototype design](https://i.imgur.com/sKlvWCo.png)
 
@@ -56,7 +56,6 @@ There were a couple of limitation to the prototype, a major one being that disab
 * Conducting User Testing of the Low-Fidelity Prototype
 * Conducting User Testing of the Medium-Fidelity Prototype
 * Designing Layout for Brochures
-* Editing Brochure Content
 
 ### Claire
 * Interviews with teachers
