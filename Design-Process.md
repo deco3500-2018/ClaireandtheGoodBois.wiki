@@ -84,3 +84,12 @@ There were a couple of limitation to the prototype, a major one being that disab
 * Back-end coding of prototype
 * Database design and deployment
 * Updating prototype in response to feedback
+
+## References:
+Coulton, P., Huck, J., Hudson-Smith, A., Barthel, R., Mavros, P., Roberts, J., & Powell, P. (2014). Designing interactive systems to encourage empathy between users. Proceedings Of The 2014 Companion Publication On Designing Interactive Systems - DIS Companion '14. doi: 10.1145/2598784.2602770
+
+Dyslexiahelp. (2004). “Frequently Asked Questions.” Accessed October 22, 2018. http://dyslexiahelp.umich.edu/answers/faq.
+
+Kelman, M., & Lester, G. (1997). Jumping the queue. Cambridge, Mass.: Harvard University Press.
+
+Wolfe, J., Fantuzzo, J., & Wolfe, P. (1986). The effects of reciprocal peer management and group contingencies on the arithmetic proficiency of underachieving students. Behavior Therapy, 17(3), 253-265. doi: 10.1016/s0005-7894(86)80055-7
